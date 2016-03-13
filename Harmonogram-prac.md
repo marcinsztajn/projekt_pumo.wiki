@@ -1,1 +1,3 @@
-Strona w budowie
+| **Data**          | **Opis**         |
+| ----------------- |:----------------:|
+| 13.03.2016        | Rozpoczęcie prac |
