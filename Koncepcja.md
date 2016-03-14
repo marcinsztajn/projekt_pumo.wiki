@@ -1,1 +1,1 @@
-![](file:///C:/Users/Marcin/Downloads/Diagram_logowanie.png)
+![](http://s27.postimg.org/kieun5ypv/Diagram_logowanie.png)
