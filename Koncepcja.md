@@ -1,1 +1,1 @@
-Strona w budowie
+![](file:///C:/Users/Marcin/Downloads/Diagram_logowanie.png)
