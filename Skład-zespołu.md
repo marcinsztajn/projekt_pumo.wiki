@@ -1,2 +1,2 @@
-+**Marcin Puchlik**
-+**Arkadiusz Czuba**
+* **Marcin Puchlik**
+* **Arkadiusz Czuba**
