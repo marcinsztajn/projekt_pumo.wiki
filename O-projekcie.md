@@ -1,4 +1,4 @@
-# **Nazwa aplikacji:**
+##  **Nazwa aplikacji:**
 Wielofunkcyjny odtwarzacz playlist z serisu yt
-# **Opis:**
+##  **Opis:**
 Aplikacja ma na celu ułatwienie użytkownikowi dostępu do muzyki w serwisie youtube.com
